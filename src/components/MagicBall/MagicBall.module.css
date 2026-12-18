@@ -1,0 +1,154 @@
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  background: linear-gradient(160deg, #f4f9ff, #e8f1fb);
+  border: 1px solid #c3d9f2;
+  border-radius: 12px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(90, 140, 200, 0.15);
+}
+
+h1 {
+  font-size: 24px;
+  color: #1c3d6e;
+  margin-bottom: 20px;
+}
+
+.input {
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #a8c4e4;
+  border-radius: 6px;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 12px;
+  background: #ffffff;
+  color: #1c3d6e;
+}
+
+.input::placeholder {
+  color: #8fa8c4;
+}
+
+.input:focus {
+  border-color: #2e6db4;
+  box-shadow: 0 0 0 3px rgba(46, 109, 180, 0.12);
+}
+
+.askBtn {
+  padding: 10px 20px;
+  background: #2e6db4;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.askBtn:hover {
+  background: #24558e;
+}
+
+.prediction {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1c3d6e;
+  padding: 20px;
+  background: #eaf3fc;
+  border-radius: 8px;
+  margin-top: 16px;
+}
+
+.ball {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 3px solid #9cc4ea;
+  background: radial-gradient(circle at 35% 30%, #3f8fd4, #1f4e8c 70%, #12305c);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+  margin: 20px auto 0;
+  box-shadow:
+    0 0 20px rgba(63, 143, 212, 0.35),
+    inset -8px -12px 30px rgba(0, 20, 50, 0.5),
+    inset 6px 8px 20px rgba(160, 210, 255, 0.25);
+  position: relative;
+  animation: ballGlow 4s ease-in-out infinite;
+}
+
+.ball::before {
+  content: '';
+  position: absolute;
+  top: 18px;
+  left: 30px;
+  width: 40px;
+  height: 26px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  filter: blur(6px);
+  transform: rotate(-25deg);
+}
+
+@keyframes ballGlow {
+  0%, 100% {
+    box-shadow:
+      0 0 16px rgba(63, 143, 212, 0.3),
+      inset -8px -12px 30px rgba(0, 20, 50, 0.5),
+      inset 6px 8px 20px rgba(160, 210, 255, 0.25);
+  }
+  50% {
+    box-shadow:
+      0 0 26px rgba(63, 143, 212, 0.45),
+      inset -8px -12px 30px rgba(0, 20, 50, 0.5),
+      inset 6px 8px 20px rgba(160, 210, 255, 0.3);
+  }
+}
+
+.ballText {
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.error {
+  color: #c62828;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.inputScreen {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.resultScreen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.backBtn {
+  padding: 10px 20px;
+  background: transparent;
+  color: #2e6db4;
+  border: 1px solid #2e6db4;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.backBtn:hover {
+  background: rgba(46, 109, 180, 0.08);
+}
